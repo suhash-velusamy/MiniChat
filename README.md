@@ -83,3 +83,4 @@ To see the chat application working properly, you need to simulate two different
 ## Author
 Developed as a web development project. 
 Written by **[Your Name/Student]**
+ 
