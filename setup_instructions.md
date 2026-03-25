@@ -44,3 +44,4 @@ Go to `http://localhost:8000` to see the login screen. You can log in as one of 
 - **User 2:** test2@example.com / password
 
 Or register a new account. Have fun chatting!
+ 
