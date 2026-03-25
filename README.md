@@ -1,4 +1,4 @@
-# Minichat - Simple Web Messaging App 💬
+# Minichat - Simple Web Messaging App
 
 ## Project Description
 Minichat is a basic functional web application that allows users to send and receive messages in real time. It was built as a project to understand how web communication and databases work together. The app uses a simple layout to focus entirely on the core chat functionality rather than complicated designs. 
